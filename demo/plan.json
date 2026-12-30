@@ -1,0 +1,13 @@
+{
+  "clips": [
+    { "file": "1-boy.mp4", "seconds": 2.5 },
+    { "file": "2-game.mp4", "seconds": 3 },
+    { "file": "3-score.mp4", "seconds": 3.25 },
+    { "file": "4-smile.mp4", "seconds": 3 }
+  ],
+  "pictures": [
+    { "file": "badge.svg", "clip": 2 },
+    { "title": "LANTERN DRIFT", "small": "MADE WITH CLAUDE", "clip": 4 }
+  ],
+  "music": "music.wav"
+}
