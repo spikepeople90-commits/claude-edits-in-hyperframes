@@ -1,0 +1,9 @@
+{
+  "name": "claude-edits-in-hyperframes",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node edit.mjs", "check": "node edit.mjs --check", "demo": "node edit.mjs --demo" },
+  "dependencies": { "hyperframes": "0.10.82", "puppeteer-core": "25.19.0" },
+  "engines": { "node": ">=22" }
+}
